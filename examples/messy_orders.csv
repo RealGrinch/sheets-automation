@@ -1,0 +1,13 @@
+order_id,customer_name,email,phone,order_date,category,quantity,amount
+SO-1001,  Sample Buyer A ,buyer.a@example.com,8 (916) 555-01-01,06.01.2026,Electronics,2,98.00
+SO-1002,Sample Buyer B,buyer.b@example.com,+7 916 555-01-02,2026-01-08,Office,3,25.50
+SO-1003,Sample Buyer C,not-an-email,9165550103,08/01/2026,Furniture,1,189.00
+SO-1004,Sample Buyer D,buyer.d@example.com,123,2026-01-10,Software,2,70.00
+SO-1005,Sample Buyer E,buyer.e@example.com,8 916 555 0105,31.02.2026,Electronics,1,49.00
+SO-1006,Sample Buyer F,buyer.f@example.com,+7 916 555-01-06,2026/01/12,Office,-1,18.00
+SO-1007,,buyer.g@example.com,8 916 555-01-07,13.01.2026,Furniture,1,95.00
+SO-1008,Sample Buyer H,buyer.h@example.com,8 916 555-01-08,14.01.2026,Software,,
+SO-1002,Sample Buyer B,buyer.b@example.com,+7 916 555-01-02,2026-01-08,Office,3,25.50
+SO-1009,  Sample Buyer I,buyer.i@example.com,  8-916-555-01-09  ,15.01.2026,Electronics,4,116.00
+SO-1010,Sample Buyer J,buyer.j@example.com,89165550110,2026-01-16,Office,2,24.00
+SO-1011,Sample Buyer K,buyer.k@example.com,+7 (916) 555-01-11,16/01/2026,Furniture,1,420.00
