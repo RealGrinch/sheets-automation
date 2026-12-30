@@ -1,0 +1,48 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+credentials/*
+!credentials/.gitkeep
+*.json
+!examples/*.json
+
+# Generated artifacts
+output/*
+!output/.gitkeep
+*.xlsx
+!examples/*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db

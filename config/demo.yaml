@@ -1,0 +1,47 @@
+# Alternate copy of the demo config for clients who keep YAML under config/.
+# The CLI default remains examples/config.yaml.
+
+report:
+  input_path: examples/sales_raw.xlsx
+  output_path: output/sales_report.xlsx
+  title: Demo Sales Report
+  date_column: order_date
+  category_column: category
+  amount_column: amount
+  quantity_column: quantity
+  currency_symbol: "$"
+  chart_title: Monthly revenue
+  preview_image_path: docs/sample_monthly_revenue.png
+
+cleanup:
+  input_path: examples/messy_orders.csv
+  output_path: output/orders_clean.csv
+  validation_report_path: output/validation_report.csv
+  trim_strings: true
+  dedupe_keys:
+    - order_id
+  keep: first
+  date_columns:
+    - order_date
+  phone_columns:
+    - phone
+  email_columns:
+    - email
+  required_columns:
+    - order_id
+    - customer_name
+    - email
+    - order_date
+    - amount
+  numeric_columns:
+    - amount
+    - quantity
+  date_dayfirst: true
+  default_phone_region: RU
+
+google_sheets:
+  enabled: false
+  credentials_path: credentials/service_account.json
+  spreadsheet_id: ""
+  worksheet_name: Report
+  source: report_data

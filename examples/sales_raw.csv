@@ -1,0 +1,73 @@
+order_id,order_date,category,product,region,channel,quantity,unit_price,amount
+SO-1001,2026-01-06,Electronics,USB-C Hub,North,web,1,49.00,49.00
+SO-1002,2026-01-08,Office,Desk Organizer,South,partner,2,18.00,36.00
+SO-1003,2026-01-10,Furniture,Shelf Unit,East,retail,3,95.00,285.00
+SO-1004,2026-01-12,Software,Backup License,West,web,4,79.00,316.00
+SO-1005,2026-01-14,Electronics,Wireless Mouse,North,partner,5,29.00,145.00
+SO-1006,2026-01-16,Office,Notebook Pack,South,retail,1,12.00,12.00
+SO-1007,2026-01-18,Furniture,Task Chair,East,web,2,189.00,378.00
+SO-1008,2026-01-20,Software,Design Seat,West,partner,3,24.00,72.00
+SO-1009,2026-01-22,Electronics,Laptop Stand,North,retail,4,39.00,156.00
+SO-1010,2026-01-24,Office,A4 Paper Ream,South,web,5,8.50,42.50
+SO-1011,2026-01-26,Furniture,Standing Desk,East,partner,1,420.00,420.00
+SO-1012,2026-01-28,Software,CRM Seat,West,retail,2,35.00,70.00
+SO-1013,2026-02-05,Office,A4 Paper Ream,North,web,2,8.50,17.00
+SO-1014,2026-02-07,Furniture,Standing Desk,South,partner,3,420.00,1260.00
+SO-1015,2026-02-09,Software,CRM Seat,East,retail,4,35.00,140.00
+SO-1016,2026-02-11,Electronics,USB-C Hub,West,web,5,49.00,245.00
+SO-1017,2026-02-13,Office,Desk Organizer,North,partner,1,18.00,18.00
+SO-1018,2026-02-15,Furniture,Shelf Unit,South,retail,2,95.00,190.00
+SO-1019,2026-02-17,Software,Backup License,East,web,3,79.00,237.00
+SO-1020,2026-02-19,Electronics,Wireless Mouse,West,partner,4,29.00,116.00
+SO-1021,2026-02-21,Office,Notebook Pack,North,retail,5,12.00,60.00
+SO-1022,2026-02-23,Furniture,Task Chair,South,web,1,189.00,189.00
+SO-1023,2026-02-25,Software,Design Seat,East,partner,2,24.00,48.00
+SO-1024,2026-02-27,Electronics,Laptop Stand,West,retail,3,39.00,117.00
+SO-1025,2026-03-07,Furniture,Task Chair,North,web,3,189.00,567.00
+SO-1026,2026-03-09,Software,Design Seat,South,partner,4,24.00,96.00
+SO-1027,2026-03-11,Electronics,Laptop Stand,East,retail,5,39.00,195.00
+SO-1028,2026-03-13,Office,A4 Paper Ream,West,web,1,8.50,8.50
+SO-1029,2026-03-15,Furniture,Standing Desk,North,partner,2,420.00,840.00
+SO-1030,2026-03-17,Software,CRM Seat,South,retail,3,35.00,105.00
+SO-1031,2026-03-19,Electronics,USB-C Hub,East,web,4,49.00,196.00
+SO-1032,2026-03-21,Office,Desk Organizer,West,partner,5,18.00,90.00
+SO-1033,2026-03-23,Furniture,Shelf Unit,North,retail,1,95.00,95.00
+SO-1034,2026-03-25,Software,Backup License,South,web,2,79.00,158.00
+SO-1035,2026-03-27,Electronics,Wireless Mouse,East,partner,3,29.00,87.00
+SO-1036,2026-03-29,Office,Notebook Pack,West,retail,4,12.00,48.00
+SO-1037,2026-04-06,Software,Backup License,North,web,4,79.00,316.00
+SO-1038,2026-04-08,Electronics,Wireless Mouse,South,partner,5,29.00,145.00
+SO-1039,2026-04-10,Office,Notebook Pack,East,retail,1,12.00,12.00
+SO-1040,2026-04-12,Furniture,Task Chair,West,web,2,189.00,378.00
+SO-1041,2026-04-14,Software,Design Seat,North,partner,3,24.00,72.00
+SO-1042,2026-04-16,Electronics,Laptop Stand,South,retail,4,39.00,156.00
+SO-1043,2026-04-18,Office,A4 Paper Ream,East,web,5,8.50,42.50
+SO-1044,2026-04-20,Furniture,Standing Desk,West,partner,1,420.00,420.00
+SO-1045,2026-04-22,Software,CRM Seat,North,retail,2,35.00,70.00
+SO-1046,2026-04-24,Electronics,USB-C Hub,South,web,3,49.00,147.00
+SO-1047,2026-04-26,Office,Desk Organizer,East,partner,4,18.00,72.00
+SO-1048,2026-04-28,Furniture,Shelf Unit,West,retail,5,95.00,475.00
+SO-1049,2026-05-06,Electronics,USB-C Hub,North,web,5,49.00,245.00
+SO-1050,2026-05-08,Office,Desk Organizer,South,partner,1,18.00,18.00
+SO-1051,2026-05-10,Furniture,Shelf Unit,East,retail,2,95.00,190.00
+SO-1052,2026-05-12,Software,Backup License,West,web,3,79.00,237.00
+SO-1053,2026-05-14,Electronics,Wireless Mouse,North,partner,4,29.00,116.00
+SO-1054,2026-05-16,Office,Notebook Pack,South,retail,5,12.00,60.00
+SO-1055,2026-05-18,Furniture,Task Chair,East,web,1,189.00,189.00
+SO-1056,2026-05-20,Software,Design Seat,West,partner,2,24.00,48.00
+SO-1057,2026-05-22,Electronics,Laptop Stand,North,retail,3,39.00,117.00
+SO-1058,2026-05-24,Office,A4 Paper Ream,South,web,4,8.50,34.00
+SO-1059,2026-05-26,Furniture,Standing Desk,East,partner,5,420.00,2100.00
+SO-1060,2026-05-28,Software,CRM Seat,West,retail,1,35.00,35.00
+SO-1061,2026-06-05,Office,A4 Paper Ream,North,web,1,8.50,8.50
+SO-1062,2026-06-07,Furniture,Standing Desk,South,partner,2,420.00,840.00
+SO-1063,2026-06-09,Software,CRM Seat,East,retail,3,35.00,105.00
+SO-1064,2026-06-11,Electronics,USB-C Hub,West,web,4,49.00,196.00
+SO-1065,2026-06-13,Office,Desk Organizer,North,partner,5,18.00,90.00
+SO-1066,2026-06-15,Furniture,Shelf Unit,South,retail,1,95.00,95.00
+SO-1067,2026-06-17,Software,Backup License,East,web,2,79.00,158.00
+SO-1068,2026-06-19,Electronics,Wireless Mouse,West,partner,3,29.00,87.00
+SO-1069,2026-06-21,Office,Notebook Pack,North,retail,4,12.00,48.00
+SO-1070,2026-06-23,Furniture,Task Chair,South,web,5,189.00,945.00
+SO-1071,2026-06-25,Software,Design Seat,East,partner,1,24.00,24.00
+SO-1072,2026-06-27,Electronics,Laptop Stand,West,retail,2,39.00,78.00
