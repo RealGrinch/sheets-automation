@@ -44,7 +44,7 @@ dev = [
 sheets-automation = "sheets_automation.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/TonyGrey13/sheets-automation"
+Homepage = "https://github.com/RealGrinch/sheets-automation"
 
 [tool.setuptools.packages.find]
 where = ["src"]

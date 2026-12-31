@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) [![CI](https://github.com/TonyGrey13/sheets-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/sheets-automation/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) [![CI](https://github.com/RealGrinch/sheets-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/sheets-automation/actions/workflows/ci.yml)
 
 A CLI that builds a formatted Excel report from a raw export, cleans the table, and optionally writes the data to Google Sheets.
 
@@ -24,7 +24,7 @@ Demo project with sample data. I can adapt it to your workflow.
 Requires Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/TonyGrey13/sheets-automation.git
+git clone https://github.com/RealGrinch/sheets-automation.git
 cd sheets-automation
 python3 -m venv .venv
 ```
